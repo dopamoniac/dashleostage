@@ -1,0 +1,146 @@
+Improve the existing Portfolio Projects module without redesigning the current interface.
+
+The system already includes three tabs:
+
+Overview
+WBS Structure
+Gantt Timeline
+
+Keep the current layout and visual style. Only extend the functionality.
+
+---
+
+1. WBS STRUCTURE (HIERARCHICAL)
+
+Enhance the WBS structure so it behaves like a professional hierarchical Work Breakdown Structure.
+
+The hierarchy must support multiple levels:
+
+Project
+Phase
+Deliverable
+Task
+Sub-task
+
+Each level must be collapsible and expandable.
+
+Users must be able to create nested elements inside any level.
+
+Example hierarchy:
+
+Project
+→ Phase
+→→ Deliverable
+→→→ Task
+→→→→ Sub-task
+
+---
+
+2. FULL EDITING CAPABILITIES
+
+Each WBS element must be fully editable.
+
+Users must be able to:
+
+Add new phases
+Add deliverables
+Add tasks
+Add sub-tasks
+Rename elements
+Delete elements
+Move elements using drag and drop
+Reorder elements inside the hierarchy
+
+Each item should contain editable attributes:
+
+Responsible person
+Start date
+End date
+Progress percentage
+Status
+
+---
+
+3. LINK BETWEEN WBS AND GANTT
+
+The Gantt Timeline must automatically generate from the WBS structure.
+
+Each task created in WBS must appear automatically in the Gantt timeline.
+
+Changes made in the WBS should update the Gantt chart instantly.
+
+Example:
+
+If a task start date changes in WBS → the Gantt bar updates automatically.
+
+---
+
+4. GANTT TIMELINE (PROFESSIONAL MODE)
+
+Upgrade the Gantt timeline to behave like a professional project planning tool.
+
+Each task must appear as a horizontal bar in the timeline.
+
+Users must be able to:
+
+Drag the bar to change start date
+Resize the bar to change duration
+Create dependencies between tasks
+
+Dependencies must support:
+
+Finish to Start
+Start to Start
+Finish to Finish
+
+---
+
+5. VISUAL HIERARCHY IN GANTT
+
+The Gantt must reflect the WBS hierarchy.
+
+Example display:
+
+Phase bars (large)
+Deliverables (medium)
+Tasks (small bars)
+
+Phases should automatically aggregate the duration of their tasks.
+
+---
+
+6. PROGRESS TRACKING
+
+Add progress visualization.
+
+Each bar must show completion percentage.
+
+Example:
+
+Green overlay representing progress.
+
+---
+
+7. PROJECT CONTROLS
+
+Add small control actions:
+
+Add Task
+Add Phase
+Add Dependency
+Zoom timeline
+Change time scale (days / weeks / months)
+
+---
+
+8. KEEP EXISTING DESIGN
+
+Do not change:
+
+Sidebar navigation
+Current dark theme
+Portfolio project page layout
+
+Only enhance interaction and hierarchy.
+
+The system must remain visually identical but functionally more powerful.

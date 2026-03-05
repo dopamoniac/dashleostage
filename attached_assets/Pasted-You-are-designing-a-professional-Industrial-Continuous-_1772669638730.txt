@@ -1,0 +1,346 @@
+You are designing a professional Industrial Continuous Improvement Project Management module.
+
+This module is called:
+
+OPEX Project Portfolio
+
+It belongs to an Operational Excellence War Room dashboard used in an automotive manufacturing plant.
+
+The purpose of this module is to manage and track continuous improvement projects (CI, Kaizen, productivity, quality improvements).
+
+The interface must be modern, dark theme, data-driven, and optimized for operational management.
+
+------------------------------------------------
+
+MAIN NAVIGATION
+
+In the left sidebar there is a menu item:
+
+Portfolio Projects
+
+When the user clicks it, a dedicated workspace opens.
+
+At the top right of the page there are two main tabs:
+
+OVERVIEW  
+PROJECTS
+
+------------------------------------------------
+
+1 — OVERVIEW TAB
+
+The Overview tab shows a global vision of all improvement projects.
+
+Top KPI CARDS
+
+Card 1 — Total Active Projects  
+Displays number of active CI projects.
+
+Card 2 — Total Expected Gains  
+Total financial savings expected from all projects (annualized).
+
+Card 3 — Realized Gains YTD  
+Savings already achieved during the year.
+
+Card 4 — Governance Index  
+Shows overall discipline level of project management (High / Medium / Low).
+
+------------------------------------------------
+
+PORTFOLIO HEALTH
+
+A donut chart displaying the health of projects using G/O/R logic:
+
+Green = on track  
+Orange = risk  
+Red = delayed
+
+------------------------------------------------
+
+PROJECTS BY PERFORMANCE CATEGORY
+
+A bar chart showing number of projects by impact category:
+
+Productivity  
+Quality  
+Cost  
+Safety  
+Ergonomics
+
+------------------------------------------------
+
+2 — PROJECTS TAB
+
+This tab displays the list of all improvement projects.
+
+Top actions:
+
+Search bar — search by project name or owner
+
+Filter dropdown — filter by category
+
+Button — Register Project
+
+------------------------------------------------
+
+PROJECT TABLE
+
+Columns:
+
+Project Name  
+Area / Line  
+Category  
+Impact KPI  
+Status  
+Owner  
+Expected Savings  
+Realized Savings
+
+Each row is clickable.
+
+Clicking a project opens the Project Details workspace.
+
+------------------------------------------------
+
+3 — PROJECT DETAILS PAGE
+
+This page is the operational control center for one improvement project.
+
+The layout must be organized into sections.
+
+------------------------------------------------
+
+PROJECT HEADER
+
+Displays:
+
+Project Title  
+Project Type (CI / Kaizen / Structural Improvement)
+
+Owner  
+Team Members
+
+Project Timeline  
+Start date  
+End date
+
+Impacted KPI
+
+Example:
+
+Efficiency  
+Scrap Rate  
+Downtime Rate
+
+------------------------------------------------
+
+FINANCIAL IMPACT PANEL
+
+Displays financial benefit of the project.
+
+Target Efficiency Gain  
+Realized Gain
+
+Progress bar representing savings achievement.
+
+Also shows:
+
+Impact type  
+Return Rate %
+
+------------------------------------------------
+
+BASELINE VS TARGET
+
+Two cards:
+
+Baseline (before improvement)
+
+Example:
+Manual crimping cycle time = 22 seconds  
+High operator fatigue
+
+Target (after improvement)
+
+Example:
+Automated crimping cycle = 12 seconds  
+Reduced handling
+
+------------------------------------------------
+
+RISK ASSESSMENT
+
+Panel displaying project risks.
+
+Each risk includes:
+
+Description  
+Risk level  
+Countermeasure
+
+Example:
+
+Risk: delay in sensor delivery  
+Countermeasure: contact alternative supplier
+
+------------------------------------------------
+
+IMPROVEMENT ACTION PLAN
+
+Table listing project actions.
+
+Columns:
+
+Description  
+Responsible  
+Due Date  
+Status
+
+Status values:
+
+Open  
+In Progress  
+Closed
+
+Users can add new actions.
+
+------------------------------------------------
+
+4 — WBS STRUCTURE WORKSPACE
+
+The project must include a professional Work Breakdown Structure.
+
+Accessible through a tab:
+
+Overview | WBS Structure | Gantt Timeline
+
+The WBS page shows a visual hierarchical structure of the project.
+
+Structure levels:
+
+Project  
+Phases  
+Deliverables  
+Tasks
+
+Displayed as connected boxes (tree diagram).
+
+Each node displays:
+
+Task title  
+Owner  
+Status  
+Progress
+
+Interactions:
+
+Add task  
+Delete task  
+Drag and drop  
+Collapse branches  
+Zoom in / out
+
+Clicking a node opens an edit panel.
+
+Fields:
+
+Task name  
+Description  
+Owner  
+Start date  
+End date  
+Progress  
+Dependencies
+
+------------------------------------------------
+
+5 — GANTT TIMELINE WORKSPACE
+
+The Gantt page displays the project schedule.
+
+Left side:
+
+Task hierarchy (from WBS)
+
+Right side:
+
+Timeline bars
+
+Each bar shows:
+
+Start date  
+End date  
+Progress
+
+Interactions:
+
+Drag task bars to move dates  
+Resize bars to change duration  
+Create task dependencies  
+Zoom timeline (week / month)
+
+The Gantt is synchronized with the WBS.
+
+Tasks created in WBS automatically appear in Gantt.
+
+------------------------------------------------
+
+6 — SUSTAINMENT STRATEGY
+
+Ensures improvements are maintained.
+
+Examples:
+
+Work standard updated  
+Operator training completed  
+Layered audits scheduled
+
+Also displays:
+
+Standard owner  
+Next audit date
+
+------------------------------------------------
+
+7 — GOVERNANCE DOCUMENT
+
+Button:
+
+Generate Governance Sheet (A4)
+
+Exports a project summary including:
+
+Project description  
+Baseline vs target  
+Financial gains  
+Action plan  
+Timeline
+
+------------------------------------------------
+
+UX GOALS
+
+The interface must allow managers to:
+
+Understand project status quickly  
+Track financial benefits  
+Manage actions  
+Plan tasks  
+Monitor execution
+
+The system must feel similar to:
+
+Monday.com  
+ClickUp  
+Microsoft Project
+
+But adapted for industrial continuous improvement projects.
+
+------------------------------------------------
+
+Design style:
+
+Dark theme  
+Minimalist cards  
+Clear typography  
+Smooth interactions

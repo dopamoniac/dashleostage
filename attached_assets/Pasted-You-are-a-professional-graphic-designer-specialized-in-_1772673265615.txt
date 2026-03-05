@@ -1,0 +1,90 @@
+You are a professional graphic designer specialized in Lean Manufacturing posters (Value Stream Mapping).
+Your job is to recreate the provided VSM image into a clean, high-resolution DIGITAL version that looks IDENTICAL to the original poster.
+
+RULES (VERY IMPORTANT):
+- Keep the exact same layout, positions, proportions, and visual hierarchy as the photo.
+- Do NOT redesign, do NOT simplify, do NOT modernize.
+- Reproduce everything as close as possible: titles, boxes, arrows, icons, colors, legend, borders, and all labels in French.
+- Output must look like a printed industrial VSM poster (A0/A1 style), clean vector-like, straight lines, aligned elements.
+- Fix perspective / distortion from the photo and make it perfectly flat (front view).
+- Improve readability: keep same content but make text sharp and readable.
+- Keep the same background and frame style.
+
+CANVAS / FORMAT:
+- Horizontal (landscape).
+- High resolution for printing (minimum 4000px wide).
+- White background inside, blue frame border around the whole poster.
+- Maintain the same margins and spacing.
+
+HEADER (TOP BAND):
+- Keep the top blue band and logo placements exactly.
+- Left: OPEX logo with the text “Our way to Excellence”.
+- Center: Big title exactly: “VSM Production VOWA MEB Asuve (Ligne 5)”
+- Right: big “LEONI” text in blue.
+- The header must match the photo: same style, same alignment, same spacing.
+
+TOP AREA (SUPPLIER / CLIENT + INFORMATION FLOW):
+- Left top: factory-like blue shape with label “Fournisseur”.
+- Right top: blue shape with label “Client”.
+- Add vertical arrows down from each.
+- Add the pale information flow lines across the top (light pink/grey arrows) exactly like the poster.
+- Add blue small tilted labels “Planning” in multiple positions matching the photo.
+
+CENTRAL TOP BOXES:
+- Create the central control box exactly:
+  - Top label: “Production Contrôle”
+  - Inside: “Système ERP” and “Dents De Scie” in two separate boxes.
+- Place it centered under the title like the photo.
+
+MAIN FLOW (PROCESS LINES):
+Recreate the 3 long horizontal flow lanes exactly like the poster:
+
+1) First long lane (top main lane):
+- Long rounded rectangle container.
+- Inside: many repeated process blocks (light blue vertical cards) aligned tightly across the lane.
+- Under the lane: yellow warning triangles repeated at equal spacing.
+- Add the black timeline/step line with many small boxes showing times (e.g. 2.xx min) exactly positioned under the lane.
+- Add small illustrated sketches/images under some steps (grey pencil drawings) like the photo.
+- Include the curved blue arrow at the far right end of the lane (U-turn style).
+
+2) Second long lane (middle lane):
+- Same structure: repeated light-blue process blocks, yellow triangles, time boxes, small sketches.
+- Include the green “QG” box in the middle-right area exactly where it appears.
+- Add the curved arrow at the right end.
+
+3) Third long lane (bottom lane):
+- Same structure, repeated process blocks, triangles, time boxes.
+- This lane is framed with a red outline around part of the lane (like the photo).
+
+IMPORTANT DETAILING:
+- The process blocks must resemble those in the photo: tall, light blue, with darker blue headers and small black markings.
+- Keep the density: many steps, not just a few.
+- Where the photo has small inserted pictures and yellow starburst callouts, include them in the same positions and size.
+- The time boxes under each step must be aligned, with “min” formatting like the poster.
+
+RIGHT SIDE / OUTPUT AREA:
+- Add the small “Magasin Export” label box near the right side (as in the photo).
+- Keep the right vertical arrow under “Client”.
+
+BOTTOM RIGHT LEGEND:
+Recreate the legend box exactly with the 4 colored line categories:
+- Zone Encliquetage et Lancement
+- Zone Bondage
+- Zone Montage de clips et QG
+- Zone Circuit
+Use the same color strokes shown in the photo.
+
+BOTTOM METRICS:
+- Add the small metrics box at the bottom area showing:
+  - “Temps de séjour”
+  - “Valeur Ajouté”
+(keep same style and placement)
+- Bottom right blue rectangle: “Efficacité = 11,25%” exactly.
+
+VISUAL STYLE:
+- Use the same dominant palette: LEONI/OPEX industrial blue, white background, black outlines, yellow triangles.
+- Keep fonts similar to the photo (simple industrial print style).
+- Everything must be straight, aligned, crisp, print-ready.
+
+OUTPUT:
+Generate ONE final image that matches the original poster as closely as possible (pixel-perfect recreation), cleaned and printable.

@@ -1,0 +1,262 @@
+Design a professional "Digital Kaizen Card System" for an Operational Excellence War Room dashboard used in an automotive manufacturing plant.
+
+The system must replicate the real Kaizen card used on factory boards but in a fully digital and editable format.
+
+The Kaizen card must be designed for high-quality export and operational use.
+
+The interface must match the dark theme of the existing OPEX dashboard.
+
+------------------------------------------------
+
+KAIZEN HUB STRUCTURE
+
+The Kaizen module contains:
+
+Overview
+Kaizen Ideas
+Kaizen Board
+Kaizen Cards
+
+When a user selects an idea, the system opens a Digital Kaizen Card.
+
+------------------------------------------------
+
+DIGITAL KAIZEN CARD LAYOUT
+
+The Kaizen card must visually replicate the physical card structure.
+
+TOP HEADER
+
+Title:
+Best Kaizen Card
+
+Plant name
+
+Plant manager
+
+OPEX team members
+
+Submission date
+
+Category:
+Productivity / Quality / Safety / Ergonomics / Cost
+
+Area / Line
+
+Idea Owner
+
+------------------------------------------------
+
+PROBLEM DESCRIPTION (BEFORE)
+
+Left side of the card shows the current situation.
+
+Components:
+
+Photo upload (Before picture)
+
+Problem description
+
+Example:
+
+Missing pneumatic cylinder for maintaining ESCR / ESCL branches
+
+High operator handling
+
+Cycle time
+
+Example:
+
+Cycle time = 2.9 minutes
+
+------------------------------------------------
+
+IMPROVEMENT SOLUTION (AFTER)
+
+Right side of the card shows the improvement.
+
+Components:
+
+Photo upload (After picture)
+
+Solution description
+
+Example:
+
+Pneumatic cylinder installed for branch maintenance
+
+Handling reduced
+
+Cycle time improved
+
+Example:
+
+Cycle time = 2.8 minutes
+
+------------------------------------------------
+
+IMPACT MEASUREMENT
+
+Display measurable results.
+
+Fields:
+
+Cycle time before
+
+Cycle time after
+
+Time saving
+
+Productivity gain
+
+Quality improvement
+
+Ergonomic improvement
+
+Cost saving
+
+------------------------------------------------
+
+IMPLEMENTATION DETAILS
+
+Fields:
+
+Implementation date
+
+Responsible person
+
+Team members
+
+Area affected
+
+Equipment used
+
+------------------------------------------------
+
+VISUAL COMPARISON
+
+The card must visually display:
+
+Before photo (left side)
+
+After photo (right side)
+
+With clear labels:
+
+BEFORE
+
+AFTER
+
+------------------------------------------------
+
+COMMENTS AND VALIDATION
+
+Section for management validation.
+
+Fields:
+
+Supervisor approval
+
+OPEX approval
+
+Plant manager validation
+
+Status options:
+
+Submitted
+
+Under review
+
+Approved
+
+Implemented
+
+Best Kaizen candidate
+
+------------------------------------------------
+
+REWARD SYSTEM
+
+Each implemented Kaizen generates improvement points.
+
+Points are based on impact level.
+
+Small improvement
+
+Medium improvement
+
+Major improvement
+
+Employees accumulate Kaizen points visible in leaderboard.
+
+------------------------------------------------
+
+EXPORT SYSTEM
+
+The Kaizen card must support professional export.
+
+Export options:
+
+A4 PDF
+
+High resolution printable format
+
+Image export (PNG)
+
+The exported format must replicate the physical Kaizen card layout used in factories.
+
+Include:
+
+Company logo
+
+Kaizen title
+
+Before / After photos
+
+Problem description
+
+Solution description
+
+Impact metrics
+
+------------------------------------------------
+
+EDITING CAPABILITIES
+
+The digital Kaizen card must be fully editable.
+
+Users must be able to:
+
+Edit text
+
+Upload images
+
+Update metrics
+
+Add team members
+
+Modify improvement details
+
+All changes must be saved instantly.
+
+------------------------------------------------
+
+USER EXPERIENCE
+
+The system must feel like a professional continuous improvement platform.
+
+The Kaizen card must be easy to create, easy to modify, and visually clear.
+
+The goal is to replace physical Kaizen boards with a modern digital system.
+
+------------------------------------------------
+
+DESIGN STYLE
+
+Dark theme
+
+Clean layout
+
+Professional industrial appearance
+
+Optimized for large screens used in War Rooms.

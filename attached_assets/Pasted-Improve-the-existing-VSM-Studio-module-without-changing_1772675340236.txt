@@ -1,0 +1,106 @@
+Improve the existing VSM Studio module without changing its current structure, layout or navigation.
+
+The system already contains three modes:
+
+VSM Poster
+État Actuel
+État Futur
+
+Do not redesign the interface. Only extend its capabilities.
+
+---
+
+### 1. ÉTAT ACTUEL ANALYSIS
+
+Enhance the current state map by adding automatic analysis.
+
+Based on the process data (cycle time, uptime, inventory, operators), the system must detect potential Lean wastes.
+
+Add visual indicators above process steps when problems are detected.
+
+Examples:
+
+If cycle time is higher than takt time → mark the process as a bottleneck.
+
+If inventory between steps is too high → mark it as excess WIP.
+
+If scrap rate is high → mark it as quality waste.
+
+Use simple visual icons and colors to indicate problems without modifying the layout.
+
+---
+
+### 2. AI WASTE DETECTION PANEL
+
+Add a small analysis panel on the right side of the État Actuel page.
+
+This panel lists detected wastes such as:
+
+Bottleneck processes
+Excess inventory
+Low uptime operations
+High scrap rate
+
+Each detected problem should reference the corresponding process.
+
+---
+
+### 3. LEAN IMPROVEMENT SUGGESTIONS
+
+Under the waste detection panel add a section called:
+
+Lean Improvement Suggestions
+
+The system must generate simple improvement ideas such as:
+
+Reduce WIP using Kanban
+Balance line workload
+Split bottleneck process
+Reduce changeover time
+
+These suggestions must not modify the map automatically but serve as recommendations.
+
+---
+
+### 4. FUTURE STATE SUPPORT
+
+Enhance the État Futur mode so that users can easily simulate improvements.
+
+Allow users to modify:
+
+Cycle times
+Inventory levels
+Number of operators
+
+When modifications are made, the system must automatically recalculate:
+
+Lead Time
+Process Time
+PCE ratio
+
+---
+
+### 5. COMPARISON SUMMARY
+
+Add a comparison summary above the Future State map showing:
+
+Current Lead Time vs Future Lead Time
+Current Processing Time vs Future Processing Time
+Current PCE vs Future PCE
+
+Display the improvements clearly without modifying the existing layout.
+
+---
+
+### 6. KEEP CURRENT DESIGN
+
+Do not redesign the interface.
+
+Keep:
+
+Current layout
+Existing buttons
+Current dark theme
+Current process card design
+
+Only add analytical capabilities and improvement suggestions.
